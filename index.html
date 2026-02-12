@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome Back Misty</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align:center;
+  background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fad0c4);
+  color:white;
+}
+
+h1{
+  margin-top:40px;
+  font-size:48px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px #fff; }
+  to{ text-shadow:0 0 25px #ff4da6; }
+}
+
+.icons{
+  margin-top:40px;
+}
+
+button{
+  padding:15px 25px;
+  margin:15px;
+  font-size:20px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  background:#ff4da6;
+  color:white;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+#content{
+  margin-top:40px;
+  font-size:24px;
+}
+
+img{
+  width:260px;
+  margin:10px;
+  border-radius:20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>✨ Welcome Back Misty ✨</h1>
+<p>My Best Friend Forever 💛🎉</p>
+
+<div class="icons">
+<button onclick="showMessage()">💌 Message</button>
+<button onclick="showPhotos()">📸 Photos</button>
+<button onclick="showSurprise()">🎁 Surprise</button>
+</div>
+
+<div id="content"></div>
+
+<script>
+
+function showMessage(){
+document.getElementById("content").innerHTML =
+"❤️ I missed you so much! Every moment without you felt incomplete. Welcome back to where you truly belong — with your best friend ❤️";
+}
+
+function showPhotos(){
+document.getElementById("content").innerHTML =
+"<img src='https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif'>\
+<img src='https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif'>\
+<img src='https://media.giphy.com/media/12XDYvMJNcmLgQ/giphy.gif'>";
+}
+
+function showSurprise(){
+document.getElementById("content").innerHTML =
+"🌍 Paris dreams, concert nights, Pokémon adventures — more memories waiting for us! 🎶⚡<br><br>\
+<img src='https://media.giphy.com/media/10LKovKon8DENq/giphy.gif'>\
+<img src='https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif'>\
+<img src='https://media.giphy.com/media/26BRzozg4TCBXv6QU/giphy.gif'>";
+}
+
+</script>
+
+</body>
+</html>

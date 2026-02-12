@@ -6,48 +6,48 @@
 <style>
 body{
   margin:0;
-  font-family: 'Segoe UI', sans-serif;
+  font-family:'Segoe UI',sans-serif;
   text-align:center;
-  background: linear-gradient(120deg,#ff9a9e,#fad0c4,#fad0c4);
+  background: linear-gradient(135deg,#ff9a9e,#a18cd1,#89f7fe);
   color:white;
 }
 
 h1{
-  margin-top:40px;
-  font-size:48px;
-  animation: glow 2s infinite alternate;
+  margin-top:60px;
+  font-size:50px;
+  text-shadow:0 0 15px rgba(255,255,255,0.8);
 }
 
-@keyframes glow{
-  from{ text-shadow:0 0 10px #fff; }
-  to{ text-shadow:0 0 25px #ff4da6; }
+.subtitle{
+  font-size:24px;
+  margin-bottom:30px;
 }
 
-.icons{
-  margin-top:40px;
-}
-
-button{
-  padding:15px 25px;
+/* sticker area */
+.stickers img{
+  width:220px;
   margin:15px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* buttons */
+button{
+  padding:16px 30px;
+  margin:20px;
   font-size:20px;
   border:none;
-  border-radius:25px;
+  border-radius:30px;
   cursor:pointer;
-  background:#ff4da6;
-  color:white;
-  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  background:white;
+  color:#ff4da6;
+  font-weight:bold;
+  box-shadow:0 5px 20px rgba(0,0,0,0.25);
+  transition:0.3s;
 }
 
-#content{
-  margin-top:40px;
-  font-size:24px;
-}
-
-img{
-  width:260px;
-  margin:10px;
-  border-radius:20px;
+button:hover{
+  transform:scale(1.05);
 }
 </style>
 </head>
@@ -55,39 +55,15 @@ img{
 <body>
 
 <h1>✨ Welcome Back Misty ✨</h1>
-<p>My Best Friend Forever 💛🎉</p>
+<div class="subtitle">My Best Friend Forever 💛🎉</div>
 
-<div class="icons">
-<button onclick="showMessage()">💌 Message</button>
-<button onclick="showPhotos()">📸 Photos</button>
-<button onclick="showSurprise()">🎁 Surprise</button>
+<div class="stickers">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif">
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
 </div>
 
-<div id="content"></div>
-
-<script>
-
-function showMessage(){
-document.getElementById("content").innerHTML =
-"❤️ I missed you so much! Every moment without you felt incomplete. Welcome back to where you truly belong — with your best friend ❤️";
-}
-
-function showPhotos(){
-document.getElementById("content").innerHTML =
-"<img src='https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif'>\
-<img src='https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif'>\
-<img src='https://media.giphy.com/media/12XDYvMJNcmLgQ/giphy.gif'>";
-}
-
-function showSurprise(){
-document.getElementById("content").innerHTML =
-"🌍 Paris dreams, concert nights, Pokémon adventures — more memories waiting for us! 🎶⚡<br><br>\
-<img src='https://media.giphy.com/media/10LKovKon8DENq/giphy.gif'>\
-<img src='https://media.giphy.com/media/1qErVv5GVUac8uqBJU/giphy.gif'>\
-<img src='https://media.giphy.com/media/26BRzozg4TCBXv6QU/giphy.gif'>";
-}
-
-</script>
+<a href="message.html"><button>💌 Message</button></a>
+<a href="photos.html"><button>📸 Photos</button></a>
 
 </body>
 </html>
